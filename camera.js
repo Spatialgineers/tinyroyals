@@ -13,7 +13,7 @@ export class RoyalCamera{
       await this.waitForVideo();if(token!==this.generation)return;
       stream.getVideoTracks()[0].onended=()=>{if(token===this.generation){this.stop();this.onError('Se desconectó la cámara. Conéctala y vuelve a intentarlo.');}};
       this.onStatus('loading','Preparando tus movimientos…');
-      const worker=this.worker=new Worker('/tracking/worker.js');
+      const worker=this.worker=new Worker(new URL('./tracking/worker.js',import.meta.url));
       this.loadingTimeout=setTimeout(()=>this.fail('La magia tardó demasiado en cargar. Vuelve a encender la cámara.'),60000);
       worker.onmessage=({data})=>{
         if(this.worker!==worker)return;

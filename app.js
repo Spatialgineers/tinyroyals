@@ -86,7 +86,7 @@ function cameraStatus(status,detail){
 }
 function cameraError(text){
   const notice=$('#camera-notice');notice.textContent=text+' ';
-  const link=document.createElement('a');link.href=window.location.origin+'/';link.target='_blank';link.rel='noopener';link.textContent='Abrir teatro en otra pestaña';notice.append(link);
+  const link=document.createElement('a');link.href=new URL('./',window.location.href).href;link.target='_blank';link.rel='noopener';link.textContent='Abrir teatro en otra pestaña';notice.append(link);
   notice.hidden=false;toast('Seguimos jugando sin cámara ♡');
 }
 function onTracking(frame){
@@ -169,4 +169,4 @@ window.addEventListener('keydown',e=>{
   if($('#info-dialog').open||['INPUT','BUTTON','TEXTAREA'].includes(document.activeElement?.tagName))return;
   const keys={w:'wave',d:'dance',j:'jelly',m:'magic'};if(keys[e.key.toLowerCase()])perform(keys[e.key.toLowerCase()]);
 });
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));

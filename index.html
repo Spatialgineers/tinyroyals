@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#faf8f2">
   <meta name="description" content="Conviértete en un príncipe o una princesa y mueve tu muñeco 3D con la cámara. Un pequeño teatro de magia y movimientos silly, por Spatialgineers.">
   <title>Tiny Royals · Tu pequeño reino</title>
-  <link rel="icon" type="image/svg+xml" href="/icon.svg">
-  <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preload" href="./fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
   <svg class="svg-defs" aria-hidden="true"><defs>
@@ -30,7 +30,7 @@
     <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2m0 3h.01"/></symbol>
   </defs></svg>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="Tiny Royals, inicio"><span class="brand-mark"><svg><use href="#i-crown"/></svg></span><span>tiny<span class="brand-second">royals<span class="brand-dot">.</span></span></span></a>
+    <a class="brand" href="./" aria-label="Tiny Royals, inicio"><span class="brand-mark"><svg><use href="#i-crown"/></svg></span><span>tiny<span class="brand-second">royals<span class="brand-dot">.</span></span></span></a>
     <nav aria-label="Navegación"><span class="nav-active">Playroom <span class="nav-dot"></span></span><button class="nav-link" data-dialog="how">Cómo jugar</button><button class="nav-link" data-dialog="families">Para familias</button></nav>
     <div class="header-end"><span class="sgx">a little magic by <b>SGX</b></span><button id="sound" class="icon-button sound-off" aria-label="Activar sonidos" aria-pressed="false"><svg><use href="#i-sound"/></svg></button></div>
   </header>
@@ -76,6 +76,6 @@
   <dialog id="info-dialog" aria-labelledby="dialog-title"><button id="close-dialog" class="dialog-close icon-button" aria-label="Cerrar"><svg><use href="#i-close"/></svg></button><div id="dialog-content"></div><button id="dialog-done" class="primary-button">¡Vamos a jugar! <svg><use href="#i-arrow"/></svg></button></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <noscript><div class="no-js">Este teatro necesita JavaScript para animar los muñecos.</div></noscript>
-  <script type="module" src="/app.js"></script>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>
